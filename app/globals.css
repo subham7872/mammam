@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600&family=EB+Garamond:ital,wght@0,400;0,700;1,400&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-dancing: 'Dancing Script', cursive;
+    --font-playfair: 'Playfair Display', serif;
+    --font-editorial: 'EB Garamond', serif;
+    --color-crimson: #8b0000;
+    --color-rose: #ff69b4;
+    --color-blush: #ffb6c1;
+    --color-gold: #ffd700;
+    --color-ivory: #fff8f0;
+    --color-navy: #0d0d2b;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-snap-type: y mandatory;
+  cursor: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='%23FF69B4' stroke='white' stroke-width='1'><path d='M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l8.84-8.84 1.06-1.06a5.5 5.5 0 0 0 0-7.78z'/></svg>")
+      12 12,
+    auto;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  overflow-x: hidden;
+  background: transparent;
+  color: var(--color-navy);
+  font-family: 'Inter', sans-serif;
+}
+
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.editorial-frame {
+  border: 10px solid rgba(255, 182, 193, 0.55);
+  box-shadow: inset 0 0 80px rgba(255, 105, 180, 0.06);
+}
+
+.editorial-label {
+  font-family: 'Inter', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.25em;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--color-crimson);
+}
+
+.editorial-shadow {
+  box-shadow: 20px 20px 0px var(--color-rose);
+}
+
+/* Smaller stack shadow for polaroid cards */
+.polaroid-shadow {
+  box-shadow: 8px 8px 0px rgba(255, 105, 180, 0.85);
+}
+
+/* Love letter: explicit gaps between GSAP / React word spans */
+.letter-content .letter-word {
+  display: inline-block;
+  margin-right: 0.35em;
+  margin-bottom: 0.08em;
+}
+
+.letter-content .letter-word:last-child {
+  margin-right: 0;
+}
+
+/* App-wide romantic backdrop (see .love-app-shell on root layout) */
+.love-app-shell {
+  background-color: #fff5f9;
+  background-image:
+    radial-gradient(ellipse 120% 80% at 10% 20%, rgba(255, 182, 193, 0.55) 0%, transparent 55%),
+    radial-gradient(ellipse 100% 70% at 90% 80%, rgba(255, 105, 180, 0.22) 0%, transparent 50%),
+    radial-gradient(ellipse 80% 50% at 50% 0%, rgba(255, 215, 0, 0.12) 0%, transparent 45%),
+    repeating-linear-gradient(
+      135deg,
+      rgba(255, 255, 255, 0.05) 0px,
+      rgba(255, 255, 255, 0.05) 12px,
+      transparent 12px,
+      transparent 24px
+    );
+  background-attachment: fixed;
+}

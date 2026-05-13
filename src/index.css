@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600&family=EB+Garamond:ital,wght@0,400;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-dancing: "Dancing Script", cursive;
+  --font-playfair: "Playfair Display", serif;
+  --font-editorial: "EB Garamond", serif;
+  --color-crimson: #8B0000;
+  --color-rose: #FF69B4;
+  --color-blush: #FFB6C1;
+  --color-gold: #FFD700;
+  --color-ivory: #FFF8F0;
+  --color-navy: #0D0D2B;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-snap-type: y mandatory;
+  cursor: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='%23FF69B4' stroke='white' stroke-width='1'><path d='M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l8.84-8.84 1.06-1.06a5.5 5.5 0 0 0 0-7.78z'/></svg>") 12 12, auto;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  overflow-x: hidden;
+  background: var(--color-ivory);
+  color: var(--color-navy);
+  font-family: 'Inter', sans-serif;
+}
+
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.editorial-frame {
+  border: 12px solid var(--color-ivory);
+}
+
+.editorial-label {
+  font-family: 'Inter', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.25em;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--color-crimson);
+}
+
+.editorial-shadow {
+  box-shadow: 20px 20px 0px var(--color-rose);
+}

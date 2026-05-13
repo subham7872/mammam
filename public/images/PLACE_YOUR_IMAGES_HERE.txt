@@ -1,0 +1,27 @@
+Put your image files in THIS folder:
+
+  <your project root>/public/images/
+
+Next.js only serves files that are inside the same project where you run `npm run dev`
+(the folder that contains `package.json` and `public/`).
+
+Names used in code (see `src/constants/content.js`):
+
+  • Couple / hero / love-letter: IMAGE_COUPLE_STEM (default: couple-photo)
+  • Proposal “YES, FOREVER” modal only: IMAGE_PROPOSAL_YES_STEM (default: mammam9) — not used on gallery/polaroid cards
+  • Gallery + “Our World” polaroids: mammam1 … mammam20 (slot 1 → mammam1, slot 2 → mammam2, …)
+  • Slideshow (“Volume”): love1 … love4 (one per slide)
+
+IMAGE_GRID_USE_SHARED_STEM is false so each gallery/polaroid card can show a different photo. Set it true only if you want one image repeated on every card.
+
+LocalImage tries: .jpeg, .jpg, .png, .webp (and uppercase), then placeholder.svg.
+
+After copying files, restart `npm run dev`.
+
+--- Deploy on Vercel ---
+1. Push this repo to GitHub (or GitLab / Bitbucket).
+2. vercel.com → Add New Project → Import the repo.
+3. Framework: Next.js (auto). Build: npm run build. Output: default (.next).
+4. Deploy. No env vars required unless you add API keys later.
+
+If SSL errors only on your PC when running npm install, use `npm run dev:ca` locally (see package.json). Vercel does not need that.

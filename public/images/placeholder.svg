@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fce7f3"/>
+      <stop offset="100%" stop-color="#fbcfe8"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <path fill="#ec4899" opacity="0.55" d="M200 120c-35-32-80-22-80 52 0 62 80 110 80 110s80-48 80-110c0-74-45-84-80-52z"/>
+  <text x="200" y="300" text-anchor="middle" fill="#9d174d" font-family="Georgia,serif" font-size="18">Add your photo</text>
+  <text x="200" y="330" text-anchor="middle" fill="#831843" font-family="system-ui,sans-serif" font-size="13">public/images</text>
+</svg>
